@@ -1,0 +1,82 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width,initial-scale=1">
+  <title>Lesotho on camera</title>
+  <link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@400;700&family=Playfair+Display:ital,wght@0,400;0,700;1,500&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body class="gallery">
+   <script src="java.js"></script>
+
+  <header class="site-header">
+    <nav class="nav">
+      <a class="logo" href="index.html">Explore Lesotho</a>
+      <ul class="nav-links">
+        <li><a href="index.html">Home</a></li>
+        <li><a href="about.html">About</a></li>
+        <li><a class="active" href="gallery.html">Gallery</a></li>
+      </ul>
+      <button class="menu-toggle" aria-label="toggle menu">☰</button>
+    </nav>
+  </header>
+
+  <main class="container">
+    <h1 class="main-heading">Lesotho on camera</h1>
+
+    <section class="gallery-grid">
+      <figure class="g-item left">
+        <img src="valley.jpg" alt="Highlands valley">
+        <figcaption>Highlands valley</figcaption>
+      </figure>
+
+      <figure class="g-item center">
+        <img src="one.jpg" alt="Maletsunyane Falls">
+        <figcaption>Maletsunyane Falls</figcaption>
+      </figure>
+
+      <figure class="g-item right">
+        <img src="blanket.jpg" alt="Basotho blanket market">
+        <figcaption>Craft market</figcaption>
+      </figure>
+
+      <figure class="g-item wide">
+        <img src="sani.jpg" alt="Sani Pass road">
+        <figcaption>Sani Pass</figcaption>
+      </figure>
+
+      <figure class="g-item">
+        <img src="mokorotlo.jpg" alt="Mokorotlo hat">
+        <figcaption>Mokorotlo hat</figcaption>
+      </figure>
+    </section>
+    <div class="controls">
+  <button data-filter="all">All</button>
+  <button data-filter="mountain">Mountains</button>
+  <button data-filter="culture">Culture</button>
+</div>
+
+<section id="grid">
+  <figure><img src="maletsunyane.jpg" data-cat="mountain" alt="Maletsunyane"><figcaption>Maletsunyane</figcaption></figure>
+  <figure><img src="blanket.jpg" data-cat="culture" alt="Blanket"><figcaption>Blanket</figcaption></figure>
+  <figure><img src="sani.jpg" data-cat="mountain" alt="Sani Pass"><figcaption>Sani Pass</figcaption></figure>
+  <!-- add more figures as needed -->
+</section>
+
+<!-- lightbox -->
+<div id="lb" class="hidden">
+  <div id="lbbg"></div>
+  <img id="lbimg" alt="">
+  <p id="lbcap"></p>
+  <button id="lbx" type="button">×</button>
+</div>
+
+  </main>
+
+  <footer class="site-footer">
+    <p>©  Explore Lesotho • Photos for educational use</p>
+  </footer>
+<script src="gallery.js"></script>
+</body>
+</html>

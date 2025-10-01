@@ -1,0 +1,65 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width,initial-scale=1">
+  <title>Welcome to Lesotho!</title>
+  <link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@400;700&family=Playfair+Display:ital,wght@0,400;0,700;1,500&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body class="home">
+  <header class="site-header">
+    <nav class="nav">
+      <a class="logo" href="index.html">Explore Lesotho</a>
+      <ul class="nav-links">
+        <li><a class="active" href="index.html">Home</a></li>
+        <li><a href="about.html">About</a></li>
+        <li><a href="gallery.html">Gallery</a></li>
+      </ul>
+      <button class="menu-toggle" aria-label="toggle menu">☰</button>
+
+
+    </nav>
+  </header>
+
+  <main>
+    <section class="hero"> 
+      <img src="f:\New folder (2)\maletsunyane.jpg" alt="Maletsunyane Falls" class="hero-jpg">
+      <div class="hero-caption">Maletsunyane Falls — heart of the Kingdom in the sky</div>
+      
+    </section>
+
+    <section class="INTRODUCTION ">
+      <h1 class="main-heading">WELCOME TO THE KINGDOM IN THE SKY !</h1>
+       
+
+      <p>
+        Lesotho is a high-altitude kingdom surrounded entirely by South Africa, famed for its dramatic mountain scenery, rich Sotho traditions, and friendly people. The winding mountain roads, basalt cliffs, and clear night skies create a sense of adventure that keeps travelers coming back. Village life remains rooted in custom: colourful blankets, skilled artisans, and oral storytelling are everyday treasures. For hikers and photographers, Lesotho offers trails that range from gentle valley walks to challenging peaks topped with sweeping panoramas. The food is hearty and comforting — traditional dishes like *papa* and *moroho* reflect local ingredients and history. Cultural festivals bring communities together with dance, music, and crafts, especially during the Basotho Hat celebrations. Local guides are proud to share both geography and folklore, making visits deeply personal and memorable. Sustainable travel opportunities are growing, helping visitors support local livelihoods while protecting fragile mountain ecosystems.
+      </p>
+
+    
+
+      <p>
+        Whether you're planning a short trip or a longer stay, you'll find Lesotho's compact size a blessing — it lets you experience mountains, culture, and hospitality without long transfers. Winters offer snow in the highlands and the chance to try local winter activities, while summer brings wildflowers and busy markets. Accommodations range from cozy guesthouses to tented camps where the stars feel close enough to touch. Respectful travel means learning a few words of Sesotho and supporting community-based experiences. Pack sturdy footwear, a camera, and curiosity — Lesotho rewards those who explore its highlands with open hearts.
+      </p>
+
+      <div class="cta-row">
+        <a class="btn" href="about.html">Discover More</a>
+        <a class="btn outline" href="gallery.html">See the Gallery</a>
+        <button onclick="previous()">PREVIOUS</button>
+        <img id="Play" src="aranda-throw-aranda.jpg" width="300" alt="slideShow image">
+        <button onclick="next()">NEXT</button>
+      
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <p>© <span id="year"></span> Explore Lesotho • Built for learning</p>
+  </footer>
+
+  <p id ="message"></p>
+<button id="bgBtn" type="button" onclick="BackGround()">Background</button>
+<script src="index.js"></script>
+</body>
+</html>
